@@ -1,0 +1,270 @@
+.custom-navbar {
+  background-color: #85dada !important;
+  padding: 0.3rem 0.3rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  margin-right: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.brand-name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+  vertical-align: middle;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* --- Главное изменение --- */
+.nav-links-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: 2rem;
+  flex-wrap: nowrap;
+}
+
+/* Категория с выпадающим меню */
+.nav-category {
+  position: relative;
+  cursor: pointer;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  user-select: none;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+.nav-category:hover,
+.nav-category:focus {
+  color: #004d4d;
+  outline: none;
+}
+
+/* Выпадающий список */
+.dropdown-menu {
+  position: absolute;
+  top: 120%;
+  left: 0;
+  background-color: #004d4d;
+  border-radius: 6px;
+  padding: 0.5rem 0;
+  min-width: 160px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+  z-index: 1100;
+}
+.nav-category:hover .dropdown-menu,
+.nav-category:focus-within .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Ссылки в выпадающем меню */
+.dropdown-menu a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.25s ease;
+}
+.dropdown-menu a:hover,
+.dropdown-menu a:focus {
+  background-color: #85dada;
+  color: #004d4d;
+  outline: none;
+}
+
+/* Простые ссылки в меню */
+.nav-link {
+  font-size: 1.2rem;
+  color: #ffffff !important;
+  transition: color 0.3s ease;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.nav-link:hover,
+.nav-link:focus {
+  color: #004d4d !important;
+  text-decoration: underline;
+  outline: none;
+}
+
+/* Аватар и приветствие */
+.profile-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 1rem;
+}
+
+.avatar-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-left: 1.5rem;
+  box-shadow: 0 0 5px rgba(255 255 255 / 0.7);
+}
+.avatar-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(255 255 255 / 0.9);
+}
+
+/* Текст приветствия */
+.greeting-text {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-left: 0.75rem;
+  white-space: nowrap;
+  user-select: none;
+  font-style: italic;
+}
+
+/* Кнопка-гамбургер */
+.navbar-toggler {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1500;
+  margin-left: 1rem;
+}
+
+.toggler-icon {
+  width: 25px;
+  height: 3px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  margin: 3px 0;
+}
+
+/* Состояние открытого меню */
+.nav-links-container.active {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #85dada;
+  padding: 1rem 2rem;
+  z-index: 1200;
+  gap: 1rem;
+}
+
+/* Адаптив для планшетов */
+@media (max-width: 992px) {
+  .custom-navbar {
+    padding: 0.5rem 1rem;
+  }
+
+  .brand-name {
+    font-size: 1.5rem;
+  }
+
+  .logo {
+    width: 60px;
+  }
+
+  .nav-links-container {
+    margin-left: 1rem;
+    gap: 0.75rem;
+  }
+
+  .nav-category,
+  .nav-link {
+    font-size: 1rem;
+  }
+
+  .avatar-icon {
+    width: 45px;
+    height: 45px;
+    margin-left: 1rem;
+  }
+
+  .greeting-text {
+    font-size: 1rem;
+    display: none;
+  }
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 768px) {
+  .navbar-toggler {
+    display: flex;
+  }
+
+  .nav-links-container {
+    display: none;
+    flex-direction: column;
+    align-items: center; /* ← Центрируем по горизонтали */
+    width: 100%;
+    text-align: center;  /* ← Центрируем текст */
+  }
+
+  .nav-links-container.active {
+    display: flex;
+  }
+
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    background-color: transparent;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    padding: 0;
+    min-width: 100%;
+  }
+
+  .dropdown-menu a {
+    padding-left: 0;          /* Убираем смещение */
+    text-align: center;       /* Центрируем текст */
+    width: 100%;
+  }
+
+  .nav-category {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-category.open .dropdown-menu {
+    display: block;
+  }
+}

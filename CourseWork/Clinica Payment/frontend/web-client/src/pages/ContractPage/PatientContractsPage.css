@@ -1,0 +1,130 @@
+.patient-contracts-page {
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #f5f9fc;
+    min-height: 100vh;
+}
+
+.patient-contracts-page h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #333;
+}
+
+.patient-contracts-page input[type="text"] {
+    padding: 8px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 400px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #e1effa;
+    font-weight: bold;
+    color: #333;
+}
+
+tr:hover {
+    background-color: #f0f8ff;
+}
+
+button {
+    padding: 6px 12px;
+    margin: 2px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #357ab8;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.pagination {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.pagination button,
+.pagination .dots {
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #e1effa;
+    color: #333;
+    border: none;
+}
+
+.active-page {
+    font-weight: bold;
+    background-color: #4a90e2;
+    color: white;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.modal-content h3 {
+    margin-top: 0;
+}
+
+.modal-content ul {
+    padding-left: 20px;
+}
+
+.modal-content button {
+    margin-top: 20px;
+    background-color: #ff6b6b;
+}
+
+.modal-content button:hover {
+    background-color: #e04848;
+}

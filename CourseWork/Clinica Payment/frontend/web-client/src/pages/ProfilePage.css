@@ -1,0 +1,140 @@
+.profile-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  width: 100%;
+}
+
+.profile-card {
+  border-radius: 16px;
+  background: linear-gradient(135deg, #f0f4ff 0%, #d9e4ff 100%);
+  box-shadow: 0 10px 30px rgba(0, 123, 255, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: default;
+  position: relative;
+  padding: 3.5rem 3rem 3rem; /* сверху место под кнопки */
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 123, 255, 0.3);
+  transform: scale(1.03);
+}
+
+.profile-header {
+  border-bottom: 1px solid #aac8ff;
+  padding-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border: 3px solid #0056b3;
+  box-shadow: 0 0 10px rgba(0, 86, 179, 0.5);
+  border-radius: 50%;
+  margin-right: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.profile-avatar:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 16px #0056b3;
+}
+
+.profile-title {
+  font-weight: 700;
+  color: #003366;
+  font-size: 2rem;
+  user-select: none;
+}
+
+.profile-field {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #223366;
+  word-wrap: break-word;
+  line-height: 1.5;
+}
+
+.profile-field strong {
+  color: #001f4d;
+}
+
+.profile-buttons {
+  position: absolute;
+  top: 1.2rem;
+  right: 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.profile-buttons .btn {
+  font-size: 0.9rem;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 86, 179, 0.25);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.profile-buttons .btn-outline-danger:hover {
+  background-color: #c82333;
+  color: white;
+  border-color: #bd2130;
+}
+
+.profile-buttons .btn-outline-secondary:hover {
+  background-color: #6c757d;
+  color: white;
+  border-color: #5a6268;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .profile-container {
+    padding: 0 1rem;
+  }
+
+  .profile-card {
+    padding: 3.5rem 1.5rem 2.5rem;
+  }
+
+  .profile-buttons {
+    right: 1rem;
+    top: 1rem;
+  }
+
+  .profile-avatar {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-title {
+    font-size: 1.6rem;
+  }
+
+  .profile-field {
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-avatar {
+    width: 70px;
+    height: 70px;
+    margin-right: 1rem;
+  }
+
+  .profile-title {
+    font-size: 1.4rem;
+  }
+
+  .profile-field {
+    font-size: 0.95rem;
+  }
+}

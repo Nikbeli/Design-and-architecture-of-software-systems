@@ -1,0 +1,82 @@
+jwt:
+  secret: VGhpcy1pc0Etc2VjcmV0S2V5LXlvdS1zaG91bGQtdXNlIQ==
+
+server:
+  port: 8988
+
+spring:
+  web:
+    resources:
+      static-locations: file:uploads/
+  application:
+    name: clinica
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    # username: furniturecoup73@gmail.com
+    # password: hwba frfa mmbo bpji
+    username: clinicapayment@gmail.com
+    password: tpwj qnut rehj kfif
+    from: clinicapayment@gmail.com
+
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  freemarker:
+    template-loader-path: classpath:/templates/
+    suffix: .ftl
+    enabled: true
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/clinica
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+  # H2 console (опционально, если нужно для разработки)
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  # Swagger UI (если используется springdoc-openapi)
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+
+logging:
+  config: classpath:logback-spring.xml
+  level:
+    org.springframework.security: DEBUG
+    root: info
+    org.springframework: info
+    org.hibernate: info
+    com.zaxxer.hikari: info
+    org.springdoc: info
+    your.package.name: debug  # Замените на ваш основной пакет
+    
+  file:
+    name: logs/clinica.log
+    max-history: 30
+    max-size: 50MB
+    
+  logback:
+    rollingpolicy:
+      max-file-size: 50MB
+      total-size-cap: 1GB

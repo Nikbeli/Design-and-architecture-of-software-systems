@@ -1,0 +1,99 @@
+.contract-list-page {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+}
+
+.contract-list-page h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.contract-list-page input[type="text"] {
+  width: 100%;
+  max-width: 300px;
+  padding: 8px 12px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 5px;
+  transition: border-color 0.3s ease;
+}
+
+.contract-list-page input[type="text"]:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.contract-list-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.contract-list-page table th,
+.contract-list-page table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.contract-list-page table th {
+  background-color: #3498db;
+  color: #fff;
+  font-weight: 600;
+  user-select: none;
+}
+
+.contract-list-page table tbody tr:hover {
+  background-color: #f1f8ff;
+  cursor: pointer;
+}
+
+.contract-list-page .pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.contract-list-page .pagination button {
+  background-color: #3498db;
+  border: none;
+  padding: 8px 14px;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.contract-list-page .pagination button:disabled {
+  background-color: #a5c7f9;
+  cursor: not-allowed;
+}
+
+.contract-list-page .pagination button:not(:disabled):hover {
+  background-color: #217dbb;
+}
+
+.contract-list-page > a > button {
+  margin-bottom: 20px;
+  background-color: #2ecc71;
+  border: none;
+  padding: 10px 18px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contract-list-page > a > button:hover {
+  background-color: #27ae60;
+}

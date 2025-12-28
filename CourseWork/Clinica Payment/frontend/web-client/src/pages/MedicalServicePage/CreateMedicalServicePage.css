@@ -1,0 +1,77 @@
+.create-medical-service-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.create-medical-service-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.medical-service-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.medical-service-form label {
+  margin: 10px 0 5px;
+  font-weight: 600;
+  color: #555;
+}
+
+.medical-service-form input[type="text"],
+.medical-service-form input[type="number"],
+.medical-service-form textarea,
+.medical-service-form select,
+.medical-service-form input[type="file"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+.medical-service-form input:focus,
+.medical-service-form textarea:focus,
+.medical-service-form select:focus {
+  outline: none;
+  border-color: #3a86ff;
+}
+
+.medical-service-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+button[type="submit"] {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #3a86ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #265dd6;
+}
+
+button[disabled] {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.error-message {
+  margin-top: 15px;
+  color: red;
+  font-weight: 500;
+}
