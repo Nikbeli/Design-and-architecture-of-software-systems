@@ -1,0 +1,90 @@
+.create-contract-page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fdfdfd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.create-contract-page h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #2d3748;
+}
+
+.create-contract-page form > div {
+  margin-bottom: 18px;
+}
+
+.create-contract-page label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.create-contract-page select,
+.create-contract-page input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e0;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.create-contract-page input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.create-contract-page button[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #3182ce;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.create-contract-page button[type="submit"]:hover {
+  background-color: #2b6cb0;
+}
+
+.create-contract-page .medical-service-list {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: #f7fafc;
+}
+
+.create-contract-page .medical-service-list label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+/* CreateContractPage.css */
+.medical-service-search {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.medical-service-list {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  padding: 10px;
+  border-radius: 4px;
+}

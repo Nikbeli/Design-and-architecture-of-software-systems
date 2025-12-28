@@ -1,0 +1,65 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  animation: fadeIn 1s ease-in;
+  background: linear-gradient(to bottom right, #f1f8e9, #e3f2fd);
+  min-height: 100vh;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.main-description {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #444;
+  text-align: center;
+}
+
+.services-list {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 30px;
+  animation: slideUp 1.2s ease-out;
+}
+
+.services-list li {
+  margin: 10px 0;
+}
+
+.main-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  animation: fadeIn 2s ease-in;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

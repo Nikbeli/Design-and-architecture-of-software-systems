@@ -1,0 +1,179 @@
+.user-list-page {
+    padding: 2rem;
+}
+
+.search-input {
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.user-table th,
+.user-table td {
+    padding: 0.75rem 1rem;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.user-table th {
+    background-color: #f5f5f5;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.delete-btn {
+    background-color: #ff4d4f;
+    color: white;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: #d9363e;
+}
+
+.pagination {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination button {
+    width: 100px;
+    padding: 0.4rem 1rem;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.pagination button:hover {
+    background-color: #0056b3;
+}
+
+.pagination button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.pagination .dots {
+  padding: 0.4rem;
+  color: #777;
+  user-select: none;
+}
+
+.pagination button.active-page {
+  background-color: #0056b3;
+  font-weight: bold;
+  cursor: default;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .user-table th,
+    .user-table td {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    .pagination {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+  .user-table {
+    font-size: 0.85rem;
+    min-width: 700px; /* для горизонтального скролла */
+  }
+
+  .table-container {
+    overflow-x: auto;
+  }
+
+  .user-table th,
+  .user-table td {
+    padding: 0.4rem 0.6rem;
+    white-space: nowrap;
+  }
+
+  .search-input {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .delete-btn {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .pagination button {
+    width: auto;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .pagination .dots {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-input {
+    font-size: 0.85rem;
+  }
+
+  .pagination button {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.6rem;
+  }
+
+  .delete-btn {
+    font-size: 0.75rem;
+  }
+}
+
